@@ -1,0 +1,4 @@
+2026-12-16T05:52:14Z INFO Logging to /tmp/logs/update_2026-12-16T05-52-14Z.log.
+2026-12-16T05:52:14Z INFO Update content-id-to-dandiset-paths (base directory /tmp).
+2026-12-16T05:52:17Z INFO Reading 1313 of 2050 asset manifests this run.
+2026-12-16T05:52:56Z INFO Wrote 800751 records to /tmp/derivatives/content_id_to_dandiset_paths.zarr in 0.7 min (peak memory 2211 MiB).
